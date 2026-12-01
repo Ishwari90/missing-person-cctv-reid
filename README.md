@@ -129,11 +129,11 @@ The project supports the following components of a CCTV search system:
 - Ranked candidate generation for human verification
   
 
-- [Task 1 — Text-based Person Search](./notebooks/task-1-text-based-person-search-final.ipynb)
-- [Task 2 — Multimodal Retrieval](./notebooks/task-2-face-body-text-multimodal-fusion%20(1).ipynb)
-- [Task 3 — Occlusion-robust Person Re-ID](./notebooks/task-3-occlusion-robust-person-reid-final.ipynb)
-- [Task 4 — Unsupervised New-camera Adaptation](./notebooks/task-4-unsupervised-new-camera-adaptation.ipynb)
-- [Task 5 — Video Tracklet Re-ID](./notebooks/task-5-video-tracklet-reid%20(1).ipynb)
+ [Task 1 — Text-based Person Search](./notebooks/task-1-text-based-person-search-final.ipynb)
+ [Task 2 — Multimodal Retrieval](./notebooks/task-2-face-body-text-multimodal-fusion%20(1).ipynb)
+ [Task 3 — Occlusion-robust Person Re-ID](./notebooks/task-3-occlusion-robust-person-reid-final.ipynb)
+ [Task 4 — Unsupervised New-camera Adaptation](./notebooks/task-4-unsupervised-new-camera-adaptation.ipynb)
+ [Task 5 — Video Tracklet Re-ID](./notebooks/task-5-video-tracklet-reid%20(1).ipynb)
 
 ## Kaggle Notebooks' links:
 1. Text_Based_Person_Search : https://www.kaggle.com/code/ishwarideore/task-1-text-based-person-search-final
@@ -142,12 +142,6 @@ The project supports the following components of a CCTV search system:
 4. Unsupervised New-Camera Adaptation : https://www.kaggle.com/code/ishwarideore/task-4-unsupervised-new-camera-adaptation
 5. Video/Tracklet ReID : https://www.kaggle.com/code/ishwarideore/task-5-video-tracklet-reid
 
-## Key results
-
-- MARS Rank-1 improved from 10.69% to 28.07% using temporal tracklet aggregation.
-- Market-1501 Rank-1 improved from 75.62% to 76.48% using synthetic occlusion training.
-- Processed 230,000+ images and 20,000+ video tracklets.
-- Compared models using Rank-1, mAP, accuracy, candidate recall, clustering purity, and inference time.
 
 ## Tools
 
