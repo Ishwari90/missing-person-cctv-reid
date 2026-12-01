@@ -20,11 +20,18 @@ The project evaluates text, image, face, camera, occlusion, and video-tracklet r
 
 ## Tasks
 
-- Task 1: Text-based person search
-- Task 2: Body, text, and face-guided retrieval
-- Task 3: Occlusion-robust person Re-ID
-- Task 4: Unsupervised camera adaptation
-- Task 5: Video-tracklet Re-ID
+- [Task 1 — Text-based Person Search](./notebooks/task-1-text-based-person-search-final.ipynb)
+- [Task 2 — Multimodal Retrieval](./notebooks/task-2-face-body-text-multimodal-fusion%20(1).ipynb)
+- [Task 3 — Occlusion-robust Person Re-ID](./notebooks/task-3-occlusion-robust-person-reid-final.ipynb)
+- [Task 4 — Unsupervised New-camera Adaptation](./notebooks/task-4-unsupervised-new-camera-adaptation.ipynb)
+- [Task 5 — Video Tracklet Re-ID](./notebooks/task-5-video-tracklet-reid%20(1).ipynb)
+
+## Kaggle Notebooks' links:
+1. Text_Based_Person_Search : https://www.kaggle.com/code/ishwarideore/task-1-text-based-person-search-final
+2. Face_Body_Text_Multimodal_Fusion : https://www.kaggle.com/code/ishwarideore/task2-face-body-text-multimodal-fusion
+3. Occlusion-Robust Person ReID : https://www.kaggle.com/code/ishwarideore/task-3-occlusion-robust-person-reid-final
+4. Unsupervised New-Camera Adaptation : https://www.kaggle.com/code/ishwarideore/task-4-unsupervised-new-camera-adaptation
+5. Video/Tracklet ReID : https://www.kaggle.com/code/ishwarideore/task-5-video-tracklet-reid
 
 ## Key results
 
@@ -36,10 +43,6 @@ The project evaluates text, image, face, camera, occlusion, and video-tracklet r
 ## Tools
 
 Python, Pandas, NumPy, PyTorch, Torchvision, ResNet-50, CLIP, InsightFace, Matplotlib, Kaggle.
-
-## Evidence
-
-[Kaggle notebook collection](PASTE_YOUR_KAGGLE_COLLECTION_LINK_HERE)
 
 ## Notes
 
